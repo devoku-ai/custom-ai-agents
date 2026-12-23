@@ -1,0 +1,7 @@
+step,system,access,if_it_goes_wrong,who
+Open new requests,Quotes inbox,read,"No rental dates: draft a question to the customer",agent
+Look up each machine in the nightly stock file,Stock export,read,"Machine not in the file: list it for the hire desk",agent
+Price the days from the rate card,Rate card,read,"Longer than 28 days: mark it for a person",agent
+Draft the quote email,Quotes inbox,write,"Customer has no email: log it and move on",agent
+Add a row with the price and the draft link,Quote tracker,write,,agent
+Check the price and send the email,Quotes inbox,write,,person

@@ -1,0 +1,10 @@
+{
+  "name": "custom-ai-agents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn a process checklist into the texts you paste into a custom AI agent.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "test": "node --test tests/handover.test.ts" }
+}
