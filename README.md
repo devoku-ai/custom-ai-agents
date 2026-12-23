@@ -352,6 +352,7 @@ They do when the hours saved cost more than the computer, the AI use and the tim
 - [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check.
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): check an agent action log against a permission policy.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): rate which agent jobs have earned their autonomy.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): see what each agent is doing and fix a failed run.
 
 ## Contributing
 
