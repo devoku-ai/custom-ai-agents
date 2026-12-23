@@ -298,13 +298,13 @@ Prices are in USD before VAT or sales tax, for the Automatic region, checked on 
 
 | Computer | Billed monthly | Billed every 6 months | Size | Included credits |
 |---|---|---|---|---|
-| Beginner | USD 39 a month | USD 29 a month | 2 vCPU, 4 GB memory, 50 GB disk | 10 a month |
-| Pro | USD 99 a month | USD 69 a month | 3 vCPU, 8 GB memory, 100 GB disk | 20 a month |
-| Beast | USD 199 a month | USD 149 a month | 6 vCPU, 32 GB memory, 200 GB disk | 30 a month |
+| Beginner | $39 a month | $29 a month | 2 vCPU, 4 GB memory, 50 GB disk | 10 a month |
+| Pro | $99 a month | $69 a month | 3 vCPU, 8 GB memory, 100 GB disk | 20 a month |
+| Beast | $199 a month | $149 a month | 6 vCPU, 32 GB memory, 200 GB disk | 30 a month |
 
-You pay for the computer and not for each agent, so a second and third agent lower the cost of each one. AI use beyond the included credits is extra, at USD 1 per credit, or billed by your own AI provider if you bring a key. Backups are on by default and use 0.09 credits per GB a month. You can turn them off with **BCK**.
+You pay for the computer and not for each agent, so a second and third agent lower the cost of each one. AI use beyond the included credits is extra, at $1 per credit, or billed by your own AI provider if you bring a key. Backups are on by default and use 0.09 credits per GB a month. You can turn them off with **BCK**.
 
-**The free trial** gives you a Beginner computer for 7 days with a 10 GB disk and 3 credits. You add a card and pay USD 0. It renews at USD 39 a month unless you delete the computer under **Billing & credits** before the 7 days end. Each account gets one trial.
+**The free trial** gives you a Beginner computer for 7 days with a 10 GB disk and 3 credits. You add a card and pay $0. It renews at $39 a month unless you delete the computer under **Billing & credits** before the 7 days end. Each account gets one trial.
 
 [Start free trial](https://app.devoku.com/)
 
