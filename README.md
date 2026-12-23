@@ -76,7 +76,7 @@ Open [app.devoku.com](https://app.devoku.com/) and choose **Create account**. Yo
 
 Agents work on a cloud computer that stays on when your laptop is closed. **Beginner** is enough for a first job with email, sheets and a portal. You can move up a size later and the workspace comes along. New accounts can try a Beginner computer free for 7 days, and [What it costs](#what-it-costs) explains how the trial ends.
 
-<p align="center"><img src="assets/computer-size.png" width="360" alt="Computer size picker with Beginner selected above Pro and Beast" /></p>
+<p align="center"><img src="assets/computer-size.png" width="720" alt="Beginner, Pro and Beast computer sizes with monthly prices in US dollars" /></p>
 
 ### Step 3: hire the agent
 
