@@ -353,6 +353,7 @@ They do when the hours saved cost more than the computer, the AI use and the tim
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): check an agent action log against a permission policy.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): rate which agent jobs have earned their autonomy.
 - [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): see what each agent is doing and fix a failed run.
+- [ai-group-chat](https://github.com/devoku-ai/ai-group-chat): share your agent with a team by tagging it in a group.
 
 ## Contributing
 
